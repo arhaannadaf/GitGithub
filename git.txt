@@ -1,0 +1,5 @@
+Creating a repo using github cli 
+1. Log in using Github Account gh auth login 
+2. Follow the interactive promt select Github.com,Https and autheticate via web browser 
+3. create a repository 
+gh repo create repo-name --type (public or private)
